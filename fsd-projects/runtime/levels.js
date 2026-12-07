@@ -5,16 +5,19 @@ const LEVELS = [
     name: "Level 1",
     speed: 2,
     gameObjects: [
-      { type: "obstacle", kind: "spikes", x: 1600, y: groundY },
-      { type: "enemy", kind: "bug", x: 1600, y: groundY },
-      { type: "powerup", kind: "healthUp", x: 1600, y: groundY - 50 },
-      {
+    { type: "obstacle", kind: "spikes", x: 1600, y: groundY },
+    { type: "obstacle" , kind: "spikes", x: 900, y: groundY },
+    { type: "obstacle", kind: "spikes", x: 1400, y: groundY},
+    { type: "enemy", kind: "bug", x: 1600, y: groundY },        { type: "enemy", kind: "bug", x: 750, y: groundY },         { type: "enemy", kind: "bug", x: 1300, y: groundY },
+      { type: "powerup", kind: "healthUp", x: 1500, y: groundY - 50 },
+      { type: "powerup", kind: "healthUp", x: 1100, y: groundY - 90 }
+  {
         type: "platform",
         kind: "basicPlatform",
         x: 800,
         y: groundY - 100,
         contactHealthChange: -5,
-      },
+},
       { type: "platform", kind: "basicPlatform", x: 600, y: groundY - 60 },
       {
         type: "platform",
@@ -38,9 +41,19 @@ const LEVELS = [
     name: "Level 2",
     speed: 3,
     gameObjects: [
-      { type: "obstacle", kind: "spikes", x: 1600, y: groundY },
-      { type: "enemy", kind: "bug", x: 1600, y: groundY },
-      { type: "powerup", kind: "healthUp", x: 1600, y: groundY - 50 },
+      { type: "obstacle", kind: "spikes", x: 400, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 750, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 1100, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 1500, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 1900, y: groundY},
+      { type: "enemy", kind: "bug", x: 500, y: groundY },
+      { type: "enemy", kind: "bug", x: 850, y: groundY },
+      { type: "enemy", kind: "bug", x: 1250, y: groundY },
+      { type: "enemy", kind: "bug", x: 1650, y: groundY},
+      { type: "enemy", kind: "bug", x: 2050, y: groundY},
+      { type: "powerup", kind: "healthUp", x: 600, y: groundY - 50 },
+      { type: "powerup", kind: "healthUp", x: 1200, y: groundY - 130 },
+      { type: "powerup", kind: "healthUp", x: 1800, y: groundY - 50 },
       {
         type: "platform",
         kind: "basicPlatform",
@@ -171,4 +184,26 @@ const DEFAULT_VALUES = {
     },
   },
 };
+  // Level 3
+  {
+    name: "Level 3: The Final Challenge",
+    speed: 6, 
+    gameObjects: [,
+      
+      { type: "obstacle", kind: "spike", x: 400, y: groundY - 50 },
+
+      // 2. Add at least 5 platforms
+      { type: "platform", kind: "basicPlatform", x: 600, y: groundY - 120 },
+
+      // 3. Add at least 4 powerups
+      { type: "powerup", kind: "health", x: 800, y: groundY - 150 },
+
+      // 4. Add at least 6 enemies
+      { type: "enemy", kind: "basicEnemy", x: 1000, y: groundY - 50 },
+
+      // 5. Add exactly 1 goal near the end of the level
+      { type: "goal", kind: "portal", x: 3000, y: groundY - 100 },
+    ],
+  }
+
 // === END DEFAULT VALUES ===
